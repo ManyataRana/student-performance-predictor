@@ -1,5 +1,10 @@
 # 🎓 Student Performance Prediction System
+## 📸 Screenshots
 
+| Home / Input | Prediction Output |
+| :---: | :---: |
+| ![Input UI](screenshot1.png) | ![Prediction Result](screenshot2.png) |
+| ![Probability View](screenshot3.png) | ![Model Details](screenshot4.png) |
 An interactive machine learning web application built with **Streamlit** and **Scikit-Learn** that predicts whether a student will pass or fail based on their study habits and performance metrics using a **Random Forest Classifier**.
 
 ## 🚀 Features
@@ -15,8 +20,12 @@ An interactive machine learning web application built with **Streamlit** and **S
 - **Scikit-Learn** (Random Forest Classification)
 
 ## 📂 Project Structure
-```text
 student-performance-predictor/
 ├── app.py              # Main Streamlit application
 ├── requirements.txt    # Required Python packages
-└── README.md           # Project documentation
+├── README.md           # Project documentation
+├── screenshot1.png
+├── screenshot2.png
+├── screenshot3.png
+└── screenshot4.png
+

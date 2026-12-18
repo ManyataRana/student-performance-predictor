@@ -21,7 +21,8 @@ An interactive machine learning web application built with **Streamlit** and **S
 - **Scikit-Learn** (Random Forest Classification)
 
 ## 📂 Project Structure
-student-performance-predictor/
+
+```student-performance-predictor/
 ├── app.py              # Main Streamlit application
 ├── requirements.txt    # Required Python packages
 ├── README.md           # Project documentation
@@ -29,4 +30,4 @@ student-performance-predictor/
 ├── screenshot2.png
 ├── screenshot3.png
 └── screenshot4.png
-
+```

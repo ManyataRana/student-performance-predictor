@@ -22,7 +22,8 @@ An interactive machine learning web application built with **Streamlit** and **S
 
 ## 📂 Project Structure
 
-```student-performance-predictor/
+```text
+student-performance-predictor/
 ├── app.py              # Main Streamlit application
 ├── requirements.txt    # Required Python packages
 ├── README.md           # Project documentation

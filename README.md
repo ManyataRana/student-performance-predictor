@@ -1,11 +1,12 @@
 # 🎓 Student Performance Prediction System
+An interactive machine learning web application built with **Streamlit** and **Scikit-Learn** that predicts whether a student will pass or fail based on their study habits and performance metrics using a **Random Forest Classifier**.
 ## 📸 Screenshots
 
 | Home / Input | Prediction Output |
 | :---: | :---: |
 | ![Input UI](screenshot1.png) | ![Prediction Result](screenshot2.png) |
 | ![Probability View](screenshot3.png) | ![Model Details](screenshot4.png) |
-An interactive machine learning web application built with **Streamlit** and **Scikit-Learn** that predicts whether a student will pass or fail based on their study habits and performance metrics using a **Random Forest Classifier**.
+
 
 ## 🚀 Features
 - **Interactive Inputs:** Adjust student metrics like Study Hours per Day to get instant predictions.
